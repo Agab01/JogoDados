@@ -3,8 +3,8 @@
 **Universidade Catolica de Salvador**  
 **Disciplina:** Sistemas Distribuidos  
 **Discentes:**
-- Arthur Gabriel Palmeira Teixeira (200032374)
-- Isabel de Oliveira Passos Alves (200031136)
+- Arthur Gabriel Palmeira Teixeira
+- Isabel de Oliveira Passos Alves 
 
 ---
 
